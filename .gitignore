@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
+# Data files (don't commit large datasets)
+*.h5
+*.nc
+*.dat
+data/raw/
+# Fortran/C++
+*.o
+*.mod
+*.exe
+a.out
